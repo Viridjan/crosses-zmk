@@ -39,3 +39,7 @@ Overlays (`crosses_left.overlay`, `crosses_right.overlay`) configure trackball i
 - `config/info.json` — physical layout metadata for keymap tooling.
 - `crosses.svg` — rendered keymap image shown in README; regenerate manually when the keymap changes.
 - `zephyr/module.yml` — makes the repo a Zephyr module (`board_root: .`).
+
+## Scope
+
+Work only inside this repo. Do not read other repos or files outside it unless the user names them. (Supersystem rule, 2026-12-15.)
