@@ -8,7 +8,8 @@
 #define RAISE  2
 #define BASE_G 3
 #define LOW_G  4
-#define ADJUST 5
+#define RAISE_G 5
+#define ADJUST 6
 
 /*                              36 KEY MATRIX / LAYOUT MAPPING
   ╭────────────────────┬────────────────────╮ ╭─────────────────────┬─────────────────────╮

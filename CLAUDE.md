@@ -25,7 +25,7 @@ ZMK user-config repo for the **crosses** 36-key split keyboard (nice!nano, track
 ## Keymap structure
 
 `config/crosses.keymap` includes, in order:
-1. `definitions.dtsi` — `XXX`/`___` aliases, layer index defines (`BASE 0`, `LOWER 1`, `RAISE 2`, `BASE_G 3`, `LOW_G 4`), key-position diagram, home-row-mod macros (`MAKE_HRM`, `HML_*`/`HMR_*`), combo timing constants.
+1. `definitions.dtsi` — `XXX`/`___` aliases, layer index defines (`BASE 0`, `LOWER 1`, `RAISE 2`, `BASE_G 3`, `LOW_G 4`, `RAISE_G 5`, `ADJUST 6`), key-position diagram, home-row-mod macros (`MAKE_HRM`, `HML_*`/`HMR_*`), combo timing constants.
 2. `behaviors.dtsi` — mod-morphs, tap-dances, combos (combos use position labels, not numeric indices).
 3. `links.dtsi` — currently empty placeholder.
 
@@ -37,7 +37,7 @@ Overlays (`crosses_left.overlay`, `crosses_right.overlay`) configure trackball i
 
 - `config/crosses.conf` — Kconfig (`CONFIG_ZMK_DISPLAY=y`).
 - `config/info.json` — physical layout metadata for keymap tooling.
-- `crosses.svg` — rendered keymap image shown in README; regenerate manually when the keymap changes. Tool: keymap-drawer (`keymap`, installed via uv). The parser needs the zmk-helpers headers (clone `urob/zmk-helpers` tag `v0.3` somewhere and list its `include/` under `parse_config.zmk_additional_includes` in a keymap-drawer config, plus a `raw_binding_map` for `mdi:` glyphs). Then `keymap -c <cfg> parse -z config/crosses.keymap -c 10 -l BASE LOWER RAISE BASE_G LOW_G ADJUST -o k.yaml`, rename hold labels `LCTRL/LALT/LGUI/LSHIFT` → `Ctrl/Alt/Gui/Shift`, and `keymap -c <cfg> draw -j config/info.json k.yaml -o crosses.svg` (the `crosses` zmk_keyboard is unknown to keymap-drawer, so `-j` is required).
+- `crosses.svg` — rendered keymap image shown in README; regenerate manually when the keymap changes. Tool: keymap-drawer (`keymap`, installed via uv). The parser needs the zmk-helpers headers (clone `urob/zmk-helpers` tag `v0.3` somewhere and list its `include/` under `parse_config.zmk_additional_includes` in a keymap-drawer config, plus a `raw_binding_map` for `mdi:` glyphs). Then `keymap -c <cfg> parse -z config/crosses.keymap -c 10 -l BASE LOWER RAISE BASE_G LOW_G RAISE_G ADJUST -o k.yaml`, rename hold labels `LCTRL/LALT/LGUI/LSHIFT` → `Ctrl/Alt/Gui/Shift`, and `keymap -c <cfg> draw -j config/info.json k.yaml -o crosses.svg` (the `crosses` zmk_keyboard is unknown to keymap-drawer, so `-j` is required).
 
 ## Flashing and rollback
 
