@@ -37,7 +37,12 @@ Overlays (`crosses_left.overlay`, `crosses_right.overlay`) configure trackball i
 
 - `config/crosses.conf` — Kconfig (`CONFIG_ZMK_DISPLAY=y`).
 - `config/info.json` — physical layout metadata for keymap tooling.
-- `crosses.svg` — rendered keymap image shown in README; regenerate manually when the keymap changes.
+- `crosses.svg` — rendered keymap image shown in README; regenerate manually when the keymap changes. Tool: keymap-drawer (`keymap`, installed via uv). The parser needs the zmk-helpers headers (clone `urob/zmk-helpers` tag `v0.3` somewhere and list its `include/` under `parse_config.zmk_additional_includes` in a keymap-drawer config, plus a `raw_binding_map` for `mdi:` glyphs). Then `keymap -c <cfg> parse -z config/crosses.keymap -c 10 -l BASE LOWER RAISE BASE_G LOW_G ADJUST -o k.yaml`, rename hold labels `LCTRL/LALT/LGUI/LSHIFT` → `Ctrl/Alt/Gui/Shift`, and `keymap -c <cfg> draw -j config/info.json k.yaml -o crosses.svg` (the `crosses` zmk_keyboard is unknown to keymap-drawer, so `-j` is required).
+
+## Flashing and rollback
+
+- Flash: build via CI, put a half in bootloader (double-tap reset → USB drive `NICENANO`), copy `crosses_36_left.uf2` / `crosses_36_right.uf2` onto it. The drive does not say which half it is: flash one half at a time.
+- Before flashing a new layout, keep the last flashed commit on a `flashed/<date>` branch (e.g. `flashed/2026-11-25`) so it can be rebuilt with `gh workflow run build.yml --ref flashed/<date>`.
 - `zephyr/module.yml` — makes the repo a Zephyr module (`board_root: .`).
 
 ## Scope
