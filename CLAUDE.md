@@ -2,6 +2,8 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+Read `INDEX.md` first (repo map + where to make common changes); update it whenever a file is added, moved or deleted.
+
 ## What this is
 
 ZMK user-config repo for the **crosses** 36-key split keyboard (nice!nano, trackballs). No source code — only devicetree/Kconfig config compiled into firmware by ZMK.
