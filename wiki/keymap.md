@@ -40,6 +40,6 @@ Each picture puts three layers on one keyboard: the middle of a key is the first
 - **Tap-dance** `td_game` (right outer thumb): hold = LOWER, double-tap = switch to BASE_G (200 ms).
 - **Sticky Shift** on the left inner thumb (`LH0`) in BASE.
 
-## Not on the keyboard
+## Shifted symbols
 
-`@ # $ % ^ & * + _` have no key (removed 2026-12-20, user). Every other ASCII symbol is on exactly one key (the game layers repeat it in the same place).
+`! @ # $ % ^ & * ( )` are Shift + `1`…`0` on LOWER, `_` is Shift + `-`, `+` is Shift + `=` (Shift: the home-row Shift on `F`/`J`, or sticky Shift). `!` and `?` also have their own key on RAISE. The separate `@ # $ ^ & % * +` keys were removed on 2026-12-20 (user) because Shift + number already gives them.
