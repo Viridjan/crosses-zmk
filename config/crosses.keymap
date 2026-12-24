@@ -26,10 +26,10 @@ HML_C(A)   HML_A(S)  HML_G(D)  HML_S(F)  &kp G                            &kp H 
         lower {
             display-name = "-1";
             bindings = <
-&kp F1     &kp F2     &kp F3     &kp F4     &kp F5               XXX        &kp N7     &kp N8     &kp N9     XXX
-HML_C(F6)  HML_A(F7)  HML_G(F8)  HML_S(F9)  &kp F10              &kp EQUAL  &kp N4     &kp N5     &kp N6     &kp MINUS
-&kp PSCRN  XXX        XXX        &kp F11    &kp F12              XXX        &kp N1     &kp N2     &kp N3     XXX
-                                 ___        XXX      ___    ___  &kp N0     ___
+&kp F1     &kp F2     &kp F3     &kp F4     &kp F5               XXX        &kp N7     &kp N8     &kp N9     &kp MINUS
+HML_C(F6)  HML_A(F7)  HML_G(F8)  HML_S(F9)  &kp F10              XXX        &kp N4     &kp N5     &kp N6     &kp N0
+&kp PSCRN  XXX        XXX        &kp F11    &kp F12              XXX        &kp N1     &kp N2     &kp N3     &kp EQUAL
+                                 ___        XXX      ___    ___  XXX        ___
             >;
         };
 
@@ -56,10 +56,10 @@ HML_C(LBKT)  HML_A(RBKT)  HML_G(LPAR)  HML_S(RPAR)  XXX                   &kp QM
         lower_game {
             display-name = "game -1";
             bindings = <
-&kp F1     &kp F2  &kp F3  &kp F4   &kp F5               XXX        &kp N7  &kp N8  &kp N9  XXX
-&kp F6     &kp F7  &kp F8  &kp F9   &kp F10              &kp EQUAL  &kp N4  &kp N5  &kp N6  &kp MINUS
-&kp PSCRN  XXX     XXX     &kp F11  &kp F12              XXX        &kp N1  &kp N2  &kp N3  XXX
-                           ___      XXX      ___    ___  &kp N0     ___
+&kp F1     &kp F2  &kp F3  &kp F4   &kp F5               XXX        &kp N7  &kp N8  &kp N9  &kp MINUS
+&kp F6     &kp F7  &kp F8  &kp F9   &kp F10              XXX        &kp N4  &kp N5  &kp N6  &kp N0
+&kp PSCRN  XXX     XXX     &kp F11  &kp F12              XXX        &kp N1  &kp N2  &kp N3  &kp EQUAL
+                           ___      XXX      ___    ___  XXX        ___
             >;
         };
 
