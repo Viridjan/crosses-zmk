@@ -11,7 +11,7 @@ Notes on the crosses keyboard and this ZMK config. Repo file map: [INDEX.md](../
 
 ## Upkeep
 
-- When the keymap changes: update [keymap](keymap.md) (table, diagrams, missing symbols) and `crosses.svg`.
+- When the keymap changes: run `scripts/draw-wiki.py` (redraws `wiki/img/`), update [keymap](keymap.md) (table, missing symbols) and `crosses.svg`.
 - When hardware, pins, flashing or rollback branches change: update the matching page.
 - Every change: one line at the top of [log](log.md), "user" on decisions the user made.
 - New page: add it to the table above.

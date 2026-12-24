@@ -2,6 +2,7 @@
 
 Newest first. One line per change to the keyboard or the wiki; "user" marks decisions the user made.
 
+- 2026-12-24 — Wiki keymap diagrams are pictures drawn like sysup's keymap widget (`scripts/draw-wiki.py`), replacing ASCII (user).
 - 2026-12-24 — Wiki created (`wiki/`).
 - 2026-12-24 — `INDEX.md` repo map added.
 - 2026-12-24 — LOWER/LOW_G: `- 0 =` on the right outer column, 0 off the thumb (user).
