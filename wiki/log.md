@@ -2,6 +2,7 @@
 
 Newest first. One line per change to the keyboard or the wiki; "user" marks decisions the user made.
 
+- 2026-12-24 — New page [fakecrosses](fakecrosses.md): comparison and merge plan, moved out of hardware (user).
 - 2026-12-24 — Keymap page: symbols on Shift + number listed; it wrongly said `@ # $ % ^ & * + _` had no key.
 - 2026-12-24 — Wiki keymap diagrams are pictures drawn like sysup's keymap widget (`scripts/draw-wiki.py`), replacing ASCII (user).
 - 2026-12-24 — Wiki created (`wiki/`).

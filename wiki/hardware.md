@@ -32,15 +32,4 @@ The nice!nano blue LED (P0.15) is not driven by this firmware and the shield doe
 
 ## Second keyboard: fakecrosses
 
-`Viridjan/fakecrosses-zmk` (fork of `HeeTuic/zmk-for-crosses`, ZMK v0.3) is a second, similar keyboard. Same 36-key matrix pins and key order, so the keymap fits both, but one firmware cannot drive both:
-
-| | crosses | fakecrosses |
-|---|---|---|
-| Diodes | `col2row` | `row2col` |
-| Trackballs | both halves | right only |
-| Trackball SDIO / IRQ | P0.06 / P0.20 | P0.20 / P0.06 |
-| Trackball driver | `pmw3610-alt` (gggw) | `pixart,pmw3610` (DoctorWangWang) |
-| OLED | yes | not configured |
-| ZMK | pinned commit, Zephyr 4.1 | v0.3 |
-
-To build both from this repo: add a `fakecrosses_left/right` shield under `boards/shields/` (copy of the gggw shield with `row2col`, swapped trackball pins, no left trackball), add it to `build.yaml`, and move the trackball listener overrides into per-shield overlays. Not started (2026-12-20).
+Similar keyboard with its own repo, `Viridjan/fakecrosses-zmk`. Differences and whether this repo could build its firmware: [fakecrosses](fakecrosses.md).
